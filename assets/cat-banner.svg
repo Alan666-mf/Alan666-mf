@@ -39,7 +39,7 @@
   <!-- Left greeting text -->
   <text x="58" y="88" fill="#cdd6f4" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="600" letter-spacing="1.2" opacity="0.85">HELLO, WELCOME TO MY CORNER</text>
   <text x="58" y="132" fill="url(#titleGrad)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="40" font-weight="800">Hi, I'm Alan666-mf</text>
-  <text x="58" y="168" fill="#bac2de" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">欢迎来到我的猫窝 · 晒太阳</text>
+  <text x="58" y="168" fill="#bac2de" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">欢迎来到我的猫窝</text>
 
   <!-- Pill badge -->
   <rect x="58" y="182" width="176" height="22" rx="11" fill="#313244" stroke="#585b70" stroke-width="1"/>
