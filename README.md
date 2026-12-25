@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/cat-banner.svg" alt="Hi, I'm Alan666-mf" width="100%" />
+  <img src="./assets/cat-banner.svg?v=2" alt="Hi, I'm Alan666-mf" width="100%" />
 </div>
 
 <div align="center">
@@ -32,5 +32,5 @@
 <br />
 
 <div align="center">
-  <img src="./assets/cat-footer.svg" alt="Thanks for visiting" width="100%" />
+  <img src="./assets/cat-footer.svg?v=2" alt="Thanks for visiting" width="100%" />
 </div>
