@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="Welcome to Alan666-mf's GitHub">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e2e"/>
+      <stop offset="55%" stop-color="#26233a"/>
+      <stop offset="100%" stop-color="#31243f"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5c2e7"/>
+      <stop offset="50%" stop-color="#cba6f7"/>
+      <stop offset="100%" stop-color="#89b4fa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#f5c2e7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f5c2e7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="840" height="220" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="838" height="218" rx="17" fill="none" stroke="#45475a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="840" height="220" rx="18" fill="url(#glow)"/>
+
+  <!-- Subtle sparkles & stars -->
+  <g fill="#f9e2af" opacity="0.85">
+    <circle cx="88" cy="44" r="2"/>
+    <circle cx="485" cy="52" r="2.2"/>
+    <circle cx="545" cy="176" r="1.8"/>
+    <circle cx="792" cy="58" r="2"/>
+    <path d="M518 32 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 z" fill="#f5c2e7" opacity="0.9"/>
+    <path d="M770 112 l1.8 5 l5 1.8 l-5 1.8 l-1.8 5 l-1.8 -5 l-5 -1.8 l5 -1.8 z" fill="#89dceb" opacity="0.85"/>
+    <path d="M62 178 l1.6 4.4 l4.4 1.6 l-4.4 1.6 l-1.6 4.4 l-1.6 -4.4 l-4.4 -1.6 l4.4 -1.6 z" fill="#cba6f7" opacity="0.75"/>
+  </g>
+
+  <!-- Floating cute heart -->
+  <path d="M582 68 c0 -6 8 -9 11 -3 c3 -6 11 -3 11 3 c0 8 -11 14 -11 14 c0 0 -11 -6 -11 -14 z" fill="#f38ba8" opacity="0.9">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="3.2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Left greeting text -->
+  <text x="58" y="88" fill="#cdd6f4" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="600" letter-spacing="1.2" opacity="0.85">HELLO, WELCOME TO MY CORNER</text>
+  <text x="58" y="132" fill="url(#titleGrad)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="40" font-weight="800">Hi, I'm Alan666-mf</text>
+  <text x="58" y="168" fill="#bac2de" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">欢迎来到我的猫窝 · 写代码、做可视化、晒太阳</text>
+
+  <!-- Pill badge -->
+  <rect x="58" y="182" width="176" height="22" rx="11" fill="#313244" stroke="#585b70" stroke-width="1"/>
+  <circle cx="74" cy="193" r="4" fill="#a6e3a1"/>
+  <text x="86" y="197" fill="#cdd6f4" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Cozy &amp; Coding · Meow~</text>
+
+  <!-- Cute Vector Cat -->
+  <g transform="translate(612, 42)">
+    <!-- Soft shadow -->
+    <ellipse cx="78" cy="156" rx="58" ry="10" fill="#11111b" opacity="0.45"/>
+
+    <!-- Tail -->
+    <path d="M126 132 c28 -8 34 -42 18 -56" fill="none" stroke="#f5f0ea" stroke-width="13" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="0 126 132; 6 126 132; 0 126 132" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Body -->
+    <ellipse cx="78" cy="126" rx="50" ry="34" fill="#f5f0ea"/>
+
+    <!-- Ears -->
+    <path d="M36 66 L44 18 L76 46 Z" fill="#f5f0ea"/>
+    <path d="M44 58 L48 31 L67 47 Z" fill="#f5c2e7"/>
+    <path d="M120 66 L112 18 L80 46 Z" fill="#f5f0ea"/>
+    <path d="M112 58 L108 31 L89 47 Z" fill="#f5c2e7"/>
+
+    <!-- Head -->
+    <ellipse cx="78" cy="76" rx="50" ry="42" fill="#f5f0ea"/>
+
+    <!-- Forehead cute stripes -->
+    <path d="M68 42 q10 8 0 14 M78 39 q6 9 0 16 M88 42 q-10 8 0 14" stroke="#cba6f7" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.65"/>
+
+    <!-- Blush cheeks -->
+    <ellipse cx="47" cy="88" rx="9" ry="5.5" fill="#f5c2e7" opacity="0.72"/>
+    <ellipse cx="109" cy="88" rx="9" ry="5.5" fill="#f5c2e7" opacity="0.72"/>
+
+    <!-- Eyes (cute blinking!) -->
+    <g fill="#313244">
+      <ellipse cx="58" cy="76" rx="6" ry="7.2">
+        <animate attributeName="ry" values="7.2;7.2;1.1;7.2;7.2" keyTimes="0;0.88;0.92;0.96;1" dur="4.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle cx="56" cy="73.5" r="2.2" fill="#ffffff"/>
+      <ellipse cx="98" cy="76" rx="6" ry="7.2">
+        <animate attributeName="ry" values="7.2;7.2;1.1;7.2;7.2" keyTimes="0;0.88;0.92;0.96;1" dur="4.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle cx="96" cy="73.5" r="2.2" fill="#ffffff"/>
+    </g>
+
+    <!-- Nose & mouth -->
+    <path d="M74 84 q4 -3 8 0 q-4 5 -8 0 Z" fill="#f38ba8"/>
+    <path d="M78 86 q-5 7 -11 4 M78 86 q5 7 11 4" stroke="#585b70" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+
+    <!-- Whiskers -->
+    <g stroke="#9399b2" stroke-width="2" stroke-linecap="round">
+      <line x1="22" y1="78" x2="40" y2="81"/>
+      <line x1="20" y1="88" x2="39" y2="87"/>
+      <line x1="134" y1="78" x2="116" y2="81"/>
+      <line x1="136" y1="88" x2="117" y2="87"/>
+    </g>
+
+    <!-- Cute Paws -->
+    <ellipse cx="56" cy="148" rx="13" ry="9" fill="#ffffff" stroke="#e6dfd8" stroke-width="1.5"/>
+    <ellipse cx="100" cy="148" rx="13" ry="9" fill="#ffffff" stroke="#e6dfd8" stroke-width="1.5"/>
+    <circle cx="52" cy="149" r="2.3" fill="#f5c2e7"/>
+    <circle cx="56" cy="146" r="2.3" fill="#f5c2e7"/>
+    <circle cx="60" cy="149" r="2.3" fill="#f5c2e7"/>
+    <circle cx="96" cy="149" r="2.3" fill="#f5c2e7"/>
+    <circle cx="100" cy="146" r="2.3" fill="#f5c2e7"/>
+    <circle cx="104" cy="149" r="2.3" fill="#f5c2e7"/>
+  </g>
+</svg>
