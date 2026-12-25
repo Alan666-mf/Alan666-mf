@@ -12,14 +12,6 @@
 
 <br />
 
-### 关于我 / About Me
-
-- 喜欢写整洁、好看、交互顺滑的 Web 应用与可视化工具
-- 正在探索 **Vue 3**、**TypeScript**、**NestJS** 与数据可视化
-- 闲暇时晒太阳、撸猫、打磨小项目
-
----
-
 ### 精选项目 / Featured Project
 
 <div align="center">
